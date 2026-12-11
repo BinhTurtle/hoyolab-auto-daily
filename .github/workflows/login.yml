@@ -2,7 +2,10 @@ name: Daily check in
 
 on:
   schedule:
-    - cron: "0 22 * * *" # scheduled at 06:00 (UTC+8) everyday
+    # Chạy lúc 23:17 UTC+7 (00:17 UTC+8 - ngay sau khi reset ngày mới)
+    - cron: "17 16 * * *"
+    # (Tùy chọn) Chạy dự phòng thêm 1 lần lúc 11:17 UTC+7 (12:17 UTC+8)
+    - cron: "17 4 * * *"
   workflow_dispatch:
 
 permissions: {}
